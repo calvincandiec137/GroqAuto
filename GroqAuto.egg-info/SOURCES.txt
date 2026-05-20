@@ -1,8 +1,0 @@
-README.md
-client.py
-pyproject.toml
-GroqAuto.egg-info/PKG-INFO
-GroqAuto.egg-info/SOURCES.txt
-GroqAuto.egg-info/dependency_links.txt
-GroqAuto.egg-info/requires.txt
-GroqAuto.egg-info/top_level.txt
