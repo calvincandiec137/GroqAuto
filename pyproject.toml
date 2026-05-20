@@ -3,13 +3,17 @@ requires = ["setuptools>=70", "wheel"]
 build-backend = "setuptools.build_meta"
 
 [project]
-name = "GroqAuto"
-version = "0.1.0"
+name = "groq-rotator"
+version = "0.1.1"
 description = "Drop-in async Groq client with automatic API key rotation on rate limits"
 readme = "README.md"
 requires-python = ">=3.10"
 license = { text = "MIT" }
 dependencies = ["groq>=0.9.0"]
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["groq_rotator*"]
 
 [project.urls]
 Homepage = "https://github.com/calvincandiec137/GroqAuto"
